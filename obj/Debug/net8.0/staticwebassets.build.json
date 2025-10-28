@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "uEuficgCw4aWHAf2KHEM3J7uoBbuNfh26Fmunr4Px/I=",
+  "Source": "Deployment",
+  "BasePath": "_content/Deployment",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
